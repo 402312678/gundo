@@ -1,5 +1,5 @@
 def calculator():
-    print("****Welcome to the simple calculator*********")
+    print("******Welcome to the simple calculator*********")
     print("Please select an operation:")
 
     print("1. Addition")
@@ -29,3 +29,4 @@ def calculator():
         num2=int(input("Enter the first number:"))
         result=num1*num2
         print("The result is:",result)
+calculator()
