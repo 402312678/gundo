@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Hub — Sign Up</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="test.css">
+</head>
+<body class="auth-page">
+  <div class="bg-orb orb2"></div>
+  <div class="bg-orb orb3"></div>
+
+  <div class="auth-card">
+    <h1>Create Account</h1>
+    <p class="subtitle">Start tracking your study progress today</p>
+
+    <form id="signupForm">
+      <div class="input-group">
+        <label>Full Name</label>
+        <input type="text" id="suName" placeholder="Alex Student" required>
+      </div>
+      <div class="input-group">
+        <label>Email</label>
+        <input type="email" id="suEmail" placeholder="you@email.com" required>
+      </div>
+      <div class="input-group">
+        <label>Password</label>
+        <input type="password" id="suPassword" placeholder="Min 8 characters" required>
+      </div>
+      <button type="submit" class="btn-primary">Sign Up</button>
+    </form>
+
+    <p class="switch-auth">Already have an account? <a href="login.html">Log in</a></p>
+  </div>
+
+  <script src="test.js"></script>
+</body>
+</html>

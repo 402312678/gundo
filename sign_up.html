@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<stle lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-color: #964d4d;
+    }
+</style>    
+<body>
+    <form action="">
+        <label for="name">Name</label><br>
+        <input type="text" id="name" required><br>
+        <label for="surname">Surname</label><br>
+        <input type="text" id="surname" required><br>
+        <label for="phone">Phone Number</label><br>
+        <input type="text" id="phone" required><br>
+        <label for="email">Email</label><br>
+        <input type="email" id="email" required><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+</body>
+<script>
+    
+    const form = document.querySelector('form');
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('name').value;
+        const surname = document.getElementById('surname').value;
+        const phone = document.getElementById('phone').value;
+        const email = document.getElementById('email').value;
+
+        console.log(`Name: ${name}, Surname: ${surname}, Phone: ${phone}, Email: ${email}`);
+    });
+</script>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Hub — Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Animated background -->
+  <div class="bg-orb orb1"></div>
+  <div class="bg-orb orb2"></div>
+  <div class="bg-orb orb3"></div>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <span class="logo">📚 Study Hub</span>
+      <button class="close-btn" id="closeSidebar">✕</button>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="index.html" class="nav-link active">🏠 Home</a>
+      <a href="#" class="nav-link">📝 Notes</a>
+      <a href="#" class="nav-link">⏱️ Timer</a>
+      <a href="#" class="nav-link">📊 Progress</a>
+      <a href="login.html" class="nav-link logout">⬅️ Sign Out</a>
+    </nav>
+  </aside>
+
+  <!-- Main -->
+  <main class="main-content">
+    <header class="topbar">
+      <button class="hamburger" id="openSidebar">☰</button>
+      <h1>Welcome back, <span id="userName">Student</span> 👋</h1>
+      <button class="theme-toggle" id="themeToggle">🌙</button>
+    </header>
+
+    <section class="hero">
+      <h2>Ready to study smarter today?</h2>
+      <p>Track your progress, stay focused, and hit your goals.</p>
+    </section>
+
+    <section class="dashboard-grid">
+      <div class="card">
+        <h3>Today's Focus</h3>
+        <p>Mathematics — Quadratic Equations</p>
+        <button class="card-btn">Start Session</button>
+      </div>
+      <div class="card">
+        <h3>Study Streak</h3>
+        <p class="big-stat">5 <span>days</span></p>
+        <small>Keep it going! 🔥</small>
+      </div>
+      <div class="card">
+        <h3>Hours This Week</h3>
+        <p class="big-stat">12.5 <span>hrs</span></p>
+        <div class="progress-bar"><div style="width: 62%"></div></div>
+      </div>
+      <div class="card">
+        <h3>Upcoming Quiz</h3>
+        <p>Science — Cell Biology</p>
+        <small>In 2 days</small>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
